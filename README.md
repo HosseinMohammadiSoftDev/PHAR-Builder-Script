@@ -195,5 +195,3 @@ public function boot()
 
 * Creator: **Hossein Mohammadi**
 * Script: `build_phar.sh` (provided)
-
-این سند را می‌توانید به عنوان `README.md` در ریشهٔ ریپو قرار دهید. امیدوارم مفید و قابل توسعه باشد — اگر خواستید من این README را به انگلیسی ترجمه کنم یا یک `CONTRIBUTING.md` و `USAGE.md` مجزا بسازم، بگو تا بسازم.
